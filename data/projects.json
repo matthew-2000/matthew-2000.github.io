@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "title": "Conversational WebGIS for Carta Natura",
+      "context": "GeoAI & conversational interfaces · 2026",
+      "description": "An experimental WebGIS for forest analysis and economic valuation of sequestered CO₂. An LLM-based interface supports GIS operations and scenario comparison, using Django, Leaflet, Python, and the OpenAI API."
+    },
+    {
+      "title": "Adaptive virtual agents",
+      "context": "MSc thesis · 2025",
+      "description": "Study and design of conversational agents in Extended Reality, connecting adaptive behaviour with interaction in immersive environments.",
+      "link": "/assets/Tesi_Ercolino_Matteo.pdf",
+      "label": "Read the thesis"
+    },
+    {
+      "title": "InMediArSI",
+      "context": "PRIN 2022 MediArSI · 2025–2026",
+      "description": "A responsive web application for geolocating and exploring historical art commissions in Southern Italy (11th–13th century). Developed within DISPAC, University of Salerno.",
+      "link": "/cv/#research",
+      "label": "Related experience"
+    },
+    {
+      "title": "CLASS / VRCLASS",
+      "context": "Immersive systems · Unity & Meta Quest",
+      "description": "A VR application based on Rational Emotive Behavior Therapy (REBT), designed to support metacognitive skills through self-observation and guided immersive activities.",
+      "link": "https://www.meta.com/experiences/27531600243090916/",
+      "label": "View on Meta"
+    },
+    {
+      "title": "WakeApp",
+      "context": "AI & multimodal interaction",
+      "description": "A support system for people with major depression, using AI and emotion recognition from audio and video. Winner of the Coach Jury award at the 11th APP Challenge. Built with Python, Flask, Flutter, and Dart.",
+      "link": "https://github.com/matthew-2000/WakeApp",
+      "label": "View repository"
+    },
+    {
+      "title": "CampUs Unisa",
+      "context": "Mobile systems · Founder & developer",
+      "description": "A cross-platform university app built with Swift, UIKit, SwiftUI, Java, Kotlin, and Firebase. More than 30,000 downloads and 1,000 daily active users, as reported in my September 2026 CV."
+    }
+  ]
+}

@@ -1,9 +1,11 @@
+import publicationData from "./publication-data.js";
+
 (function initPublicationsPage() {
   if (document.body.getAttribute("data-page") !== "publications") {
     return;
   }
 
-  const main = document.querySelector("main[data-publications-source]");
+  const main = document.querySelector("main");
   const typeFilter = document.getElementById("type-filter");
   const searchFilter = document.getElementById("search-filter");
   const listRoot = document.getElementById("publication-list");
@@ -13,7 +15,6 @@
     return;
   }
 
-  const source = main.getAttribute("data-publications-source");
   const currentUrl = new URL(window.location.href);
   let allItems = [];
   let highlightedName = "";
@@ -91,7 +92,7 @@
           "</div>",
           '<div class="publication-record-body">',
           "<h2>" + escapeHtml(item.title) + "</h2>",
-          '<p class="publication-authors">' + formatAuthors(item.authors || []) + "</p>",
+          '<p class="publication-authors">' + (item.authorsPending ? "Full author list available via DOI." : formatAuthors(item.authors || [])) + "</p>",
           '<p class="publication-venue">' + escapeHtml(item.venue || "") + " · " + escapeHtml(item.type || "") + "</p>",
           '<div class="detail-row">',
           links ? '<div class="publication-links">' + links + "</div>" : "",
@@ -130,7 +131,7 @@
         return true;
       }
 
-      const haystack = [item.title, item.venue, item.year]
+      const haystack = [item.title, item.venue, item.year, ...(item.authors || [])]
         .map(function normalize(part) {
           return String(part || "").toLowerCase();
         })
@@ -154,9 +155,9 @@
     textarea.style.left = "-9999px";
     document.body.appendChild(textarea);
     textarea.select();
-    document.execCommand("copy");
+    const copied = document.execCommand("copy");
     textarea.remove();
-    return Promise.resolve();
+    return copied ? Promise.resolve() : Promise.reject(new Error("Copy unavailable"));
   }
 
   listRoot.addEventListener("click", function onListClick(event) {
@@ -191,28 +192,17 @@
       window.setTimeout(function restoreLabel() {
         copyButton.textContent = originalText;
       }, 1200);
+    }).catch(function () {
+      copyButton.textContent = "Select and copy the citation below";
     });
   });
 
   typeFilter.addEventListener("change", applyFilters);
   searchFilter.addEventListener("input", applyFilters);
 
-  fetch(source)
-    .then(function parseResponse(response) {
-      if (!response.ok) {
-        throw new Error("Failed to load publication data");
-      }
-      return response.json();
-    })
-    .then(function hydrate(data) {
-      highlightedName = data.nameToHighlight || "";
-      allItems = (data.publications || []).slice().sort(function byYearDesc(a, b) {
-        return Number(b.year || 0) - Number(a.year || 0);
-      });
-      applyFilters();
-    })
-    .catch(function onError() {
-      resultsRoot.textContent = "";
-      listRoot.innerHTML = '<li class="empty-state">Unable to load publication data.</li>';
-    });
+  highlightedName = publicationData.nameToHighlight || "";
+  allItems = (publicationData.publications || []).slice().sort((a, b) => Number(b.year) - Number(a.year));
+  document.querySelector(".archive-controls").hidden = false;
+  typeFilter.replaceChildren(...["All", ...new Set(allItems.map(item => item.type))].map(type => new Option(type, type)));
+  applyFilters();
 })();

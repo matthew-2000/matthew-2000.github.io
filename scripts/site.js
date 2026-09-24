@@ -33,40 +33,6 @@
     }
   }
 
-  function setupReveal() {
-    var revealBlocks = document.querySelectorAll("[data-reveal]");
-    if (!revealBlocks.length || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      revealBlocks.forEach(function showBlock(block) {
-        block.classList.add("is-visible");
-      });
-      return;
-    }
-
-    var observer = new IntersectionObserver(
-      function handleEntries(entries) {
-        entries.forEach(function handleEntry(entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        threshold: 0.18,
-        rootMargin: "0px 0px -8% 0px",
-      }
-    );
-
-    revealBlocks.forEach(function observeBlock(block) {
-      var rect = block.getBoundingClientRect();
-      if (rect.top < window.innerHeight * 0.92) {
-        block.classList.add("is-visible");
-        return;
-      }
-      observer.observe(block);
-    });
-  }
-
   if (navToggle) {
     navToggle.addEventListener("click", toggleNav);
   }
@@ -77,10 +43,17 @@
     }
   });
 
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && document.body.dataset.navOpen === "true") {
+      closeNav();
+      navToggle.focus();
+    }
+  });
+
   window.addEventListener("scroll", syncHeader, { passive: true });
   window.addEventListener("resize", syncViewportState);
 
   syncHeader();
   syncViewportState();
-  setupReveal();
+  document.documentElement.classList.add("js");
 })();

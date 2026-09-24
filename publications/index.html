@@ -3,10 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta
-    name="description"
-    content="Publication archive for Matteo Ercolino with filters, citation metadata, and BibTeX."
-  />
+  <meta name="description" content="Research publications and MSc thesis by Matteo Ercolino, spanning cultural exhibits, conversational agents, and extended reality." />
   <meta name="author" content="Matteo Ercolino" />
   <title>Publications | Matteo Ercolino</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,6 +15,14 @@
   <link rel="stylesheet" href="/styles/main.css" />
   <script type="module" src="/scripts/site.js"></script>
   <script type="module" src="/scripts/publications.js"></script>
+  <link rel="canonical" href="https://matthew-2000.github.io/publications/" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <meta name="theme-color" content="#f7f6f2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Publications | Matteo Ercolino" />
+  <meta property="og:description" content="Research publications and MSc thesis by Matteo Ercolino, spanning cultural exhibits, conversational agents, and extended reality." />
+  <meta property="og:url" content="https://matthew-2000.github.io/publications/" />
+  <meta name="twitter:card" content="summary" />
 </head>
 <body data-page="publications">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -43,9 +48,11 @@
         </button>
 
         <nav class="site-nav" id="site-navigation" aria-label="Primary">
-          <a href="/">Home</a>
-          <a aria-current="page" href="/publications/">Publications</a>
+          <a href="/#research">Research</a>
+          <a href="/publications/" aria-current="page">Publications</a>
+          <a href="/#projects">Projects</a>
           <a href="/cv/">CV</a>
+          <a href="/#contact">Contact</a>
         </nav>
       </div>
     </header>
@@ -53,24 +60,20 @@
     <main
       id="main-content"
       class="page page-publications shell"
-      data-publications-source="/data/publications.json"
     >
-      <section class="page-hero page-hero-publications" data-reveal>
-        <div class="page-hero-copy" data-reveal-child>
+      <section class="page-hero page-hero-publications">
+        <div class="page-hero-copy">
           <p class="section-tag">Publications</p>
-          <h1>Publications</h1>
+          <h1>Publications<br /><em>& writing.</em></h1>
           <p class="page-hero-summary">
-            A curated archive of peer-reviewed work and academic contributions, arranged for quick
-            scanning and detailed citation access.
+            Journal and conference work, alongside my MSc thesis on interactive systems, cultural exhibits, and conversational agents in XR.
           </p>
         </div>
-        <div class="page-hero-art" data-reveal-child>
-          <img src="/assets/atlas-field.svg" alt="" />
-        </div>
+
       </section>
 
-      <section class="archive-layout section" data-reveal>
-        <aside class="archive-controls" data-reveal-child>
+      <section class="archive-layout section">
+        <aside class="archive-controls" hidden>
           <div class="archive-controls-block">
             <label for="search-filter">Search</label>
             <input id="search-filter" name="search-filter" type="search" placeholder="Title, venue, or year" />
@@ -81,8 +84,9 @@
             <select id="type-filter" name="type-filter">
               <option value="All">All</option>
               <option value="Journal">Journal</option>
+
               <option value="Conference">Conference</option>
-              <option value="Workshop">Workshop</option>
+
               <option value="Thesis">Thesis</option>
             </select>
           </div>
@@ -90,8 +94,10 @@
           <p id="publication-results" class="archive-results" aria-live="polite"></p>
         </aside>
 
-        <div class="archive-listing" data-reveal-child>
-          <ol id="publication-list" class="publication-archive-list" aria-live="polite"></ol>
+        <div class="archive-listing">
+          <ol id="publication-list" class="publication-archive-list" aria-live="polite"><!-- generated:publications --><li class="selected-publication"><div class="publication-meta"><span>Journal</span><span>2026</span></div><div class="publication-body"><h2>Affect-aware conversational adaptation in mixed reality procedural tasks</h2><p class="publication-authors">Andrea Antonio Cantone, <strong>Matteo Ercolino</strong>, Monica Sebillo, Giuliana Vitiello</p><p class="publication-venue">Journal of Ambient Intelligence and Humanized Computing</p><div class="publication-links"><a href="https://doi.org/10.1007/s12652-026-05125-z">DOI <span aria-hidden="true">↗</span></a><a href="https://link.springer.com/content/pdf/10.1007/s12652-026-05125-z.pdf">Open-access PDF <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="selected-publication"><div class="publication-meta"><span>Thesis</span><span>2025</span></div><div class="publication-body"><h2>Adaptive virtual agents: study and design of conversational agents in Extended Reality</h2><p class="publication-authors"><strong>Matteo Ercolino</strong></p><p class="publication-venue">MSc Thesis, University of Salerno</p><div class="publication-links"><a href="/assets/Tesi_Ercolino_Matteo.pdf">PDF <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="selected-publication"><div class="publication-meta"><span>Conference</span><span>2023</span></div><div class="publication-body"><h2>Designing Virtual Interactive Objects to Enhance Visitors&#39; Experience in Cultural Exhibits</h2><p class="publication-authors">Andrea Antonio Cantone, <strong>Matteo Ercolino</strong>, Marco Romano, Giuliana Vitiello</p><p class="publication-venue">Proceedings of the 2nd International Conference of the ACM Greek SIGCHI Chapter</p><div class="publication-links"><a href="https://doi.org/10.1145/3609987.3610110">DOI <span aria-hidden="true">↗</span></a></div></div></li><!-- /generated:publications --></ol>
         </div>
       </section>
     </main>

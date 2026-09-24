@@ -1,16 +1,16 @@
 {
   "areas": [
     {
-      "title": "AI-Powered Digital Twins",
-      "text": "I investigate digital twin architectures for sustainable urban transformation scenarios. The goal is to produce reliable computational support for analysis and decision workflows."
+      "title": "AI-powered Urban Digital Twins",
+      "text": "My PhD research focuses on AI-powered digital twins for sustainable urban transformation, with an interest in GeoAI and the connection between urban data, analysis, and decision-making."
     },
     {
-      "title": "Extended Reality and Adaptive Agents",
-      "text": "I study conversational and adaptive virtual agents in immersive environments. This work addresses interaction design and evaluation for robust XR systems."
+      "title": "Human–AI Interaction",
+      "text": "I study how people interact with AI through conversational interfaces, with an interest in LLMs and agentic systems. My published work examines affect-aware conversational adaptation during procedural tasks in mixed reality."
     },
     {
-      "title": "Digital Cultural Heritage Interfaces",
-      "text": "I contribute to systems for geolocating and exploring historical art commissions in Southern Italy. The technical focus is responsive data access for research and public-facing usage."
+      "title": "XR & interactive systems",
+      "text": "I study conversational agents and interaction in extended reality. Through my collaboration with HCI-USE Lab, I combine prototyping and experimentation with the design of interactive systems."
     }
   ]
 }
