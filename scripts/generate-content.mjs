@@ -9,15 +9,16 @@ const publications = pubs.map(p => `<li class="selected-publication"><div class=
 const blocks = {
  publications,
  research: read('research-story').areas.map((a,i) => `<article class="research-line"><span class="line-number" aria-hidden="true">0${i+1}</span><h3>${escape(a.title)}</h3><p>${escape(a.text)}</p></article>`).join('\n'),
- projects: read('projects').projects.map(p => `<article class="project"><p class="section-tag">${escape(p.context)}</p><h3>${escape(p.title)}</h3><p>${escape(p.description)}</p>${p.link ? `<a class="text-link" href="${escape(p.link)}">${escape(p.label)} ↗</a>` : ""}</article>`).join('\n'),
+ projects: read('projects').projects.map(p => `<article class="project"><p class="section-tag">${escape(p.context)}</p><h3>${escape(p.title)}</h3><p>${escape(p.description)}</p>${(p.links || (p.link ? [{url: p.link, label: p.label}] : [])).map(l => `<a class="text-link" href="${escape(l.url)}">${escape(l.label)} ↗</a>`).join(' ')}</article>`).join('\n'),
  skills: cv.skills.map(s => `<li>${escape(s)}</li>`).join(''),
+ languages: cv.languages.map(s => `<li>${escape(s)}</li>`).join(''),
 };
-for (const key of ['education', 'research', 'teaching']) {
+for (const key of ['education', 'research', 'teaching', 'service']) {
  blocks['cv-'+key] = cv[key].map(e => `<article class="cv-entry"><p class="entry-period">${escape(e.period)}</p><div><h3>${escape(e.title)}</h3><p class="cv-entry-org">${escape(e.organization)}</p><p>${escape(e.description)}</p></div></article>`).join('\n');
 }
 for (const file of ['index.html','publications/index.html','cv/index.html']) {
  const url = new URL('../'+file, import.meta.url);
- let content = readFileSync(url,'utf8').replace(/<!-- generated:(\w+) -->[\s\S]*?<!-- \/generated:\1 -->/g, (_,key) => `<!-- generated:${key} -->${blocks[(file.startsWith('cv/') && ['education','research','teaching'].includes(key) ? 'cv-' : '')+key]}<!-- /generated:${key} -->`);
+ let content = readFileSync(url,'utf8').replace(/<!-- generated:(\w+) -->[\s\S]*?<!-- \/generated:\1 -->/g, (_,key) => `<!-- generated:${key} -->${blocks[(file.startsWith('cv/') && ['education','research','teaching','service'].includes(key) ? 'cv-' : '')+key]}<!-- /generated:${key} -->`);
  if (file.startsWith("publications/")) content = content.replace(/<h3>/g, "<h2>").replace(/<\/h3>/g, "</h2>");
  writeFileSync(url,content);
 }
