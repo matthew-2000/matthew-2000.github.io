@@ -3,14 +3,22 @@
     {
       "title": "Conversational WebGIS for Carta Natura",
       "context": "GeoAI & conversational interfaces · 2026",
-      "description": "An experimental WebGIS for forest analysis and economic valuation of sequestered CO₂. An LLM-based interface supports GIS operations and scenario comparison, using Django, Leaflet, Python, and the OpenAI API."
+      "description": "An experimental WebGIS for forest analysis and economic valuation of sequestered CO₂. An LLM-based interface supports GIS operations and scenario comparison, using Django, Leaflet, Python, and the OpenAI API.",
+      "featured": true,
+      "summary": "An experimental WebGIS for forest analysis and economic valuation of sequestered CO₂.",
+      "illustration": "/assets/dossier-spatial.webp",
+      "illustrationCaption": "Conversational interfaces for spatial analysis."
     },
     {
       "title": "Adaptive virtual agents",
       "context": "MSc thesis · 2025",
       "description": "Study and design of conversational agents in Extended Reality, connecting adaptive behaviour with interaction in immersive environments.",
       "link": "/assets/Tesi_Ercolino_Matteo.pdf",
-      "label": "Read the thesis"
+      "label": "Read the thesis",
+      "featured": true,
+      "summary": "Study and design of conversational agents in Extended Reality.",
+      "illustration": "/assets/dossier-interaction.webp",
+      "illustrationCaption": "Conversational agents in XR environments."
     },
     {
       "title": "InMediArSI",

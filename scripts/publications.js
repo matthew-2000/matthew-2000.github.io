@@ -33,7 +33,9 @@ import publicationData from "./publication-data.js";
   function formatAuthors(authors) {
     return (authors || [])
       .map(function mapAuthor(author) {
-        if (author.trim().toLowerCase() === highlightedName.trim().toLowerCase()) {
+        if (
+          author.trim().toLowerCase() === highlightedName.trim().toLowerCase()
+        ) {
           return "<strong>" + escapeHtml(author) + "</strong>";
         }
         return escapeHtml(author);
@@ -51,10 +53,12 @@ import publicationData from "./publication-data.js";
   }
 
   function render(items) {
-    resultsRoot.textContent = items.length + " result" + (items.length === 1 ? "" : "s");
+    resultsRoot.textContent =
+      items.length + " result" + (items.length === 1 ? "" : "s");
 
     if (!items.length) {
-      listRoot.innerHTML = '<li class="empty-state">No publications match the current filter.</li>';
+      listRoot.innerHTML =
+        '<li class="empty-state">No publications match the current filter.</li>';
       return;
     }
 
@@ -63,7 +67,13 @@ import publicationData from "./publication-data.js";
         const detailId = "publication-detail-" + index;
         const links = (item.links || [])
           .map(function renderLink(link) {
-            return '<a href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(link.label) + "</a>";
+            return (
+              '<a href="' +
+              escapeHtml(link.url) +
+              '">' +
+              escapeHtml(link.label) +
+              "</a>"
+            );
           })
           .join("");
 
@@ -76,9 +86,15 @@ import publicationData from "./publication-data.js";
           typeof item.bibtex === "string" && item.bibtex.trim()
             ? [
                 '<div class="detail-row">',
-                '<button class="detail-copy" type="button" data-copy="' + detailId + '-bibtex">Copy BibTeX</button>',
+                '<button class="detail-copy" type="button" data-copy="' +
+                  detailId +
+                  '-bibtex">Copy BibTeX</button>',
                 "</div>",
-                '<pre class="detail-pre" id="' + detailId + '-bibtex">' + escapeHtml(item.bibtex) + "</pre>",
+                '<pre class="detail-pre" id="' +
+                  detailId +
+                  '-bibtex">' +
+                  escapeHtml(item.bibtex) +
+                  "</pre>",
               ].join("")
             : "";
 
@@ -87,26 +103,40 @@ import publicationData from "./publication-data.js";
         return [
           '<li class="publication-record">',
           '<div class="publication-record-index">',
-          "<strong>" + String(index + 1).padStart(2, "0") + "</strong>",
-          "<span>" + escapeHtml(item.year || "") + "</span>",
+          "<strong>" + escapeHtml(item.year || "") + "</strong>",
+          "<span>" + escapeHtml(item.type || "") + "</span>",
           "</div>",
           '<div class="publication-record-body">',
           "<h2>" + escapeHtml(item.title) + "</h2>",
-          '<p class="publication-authors">' + (item.authorsPending ? "Full author list available via DOI." : formatAuthors(item.authors || [])) + "</p>",
-          '<p class="publication-venue">' + escapeHtml(item.venue || "") + " · " + escapeHtml(item.type || "") + "</p>",
+          '<p class="publication-authors">' +
+            (item.authorsPending
+              ? "Full author list available via DOI."
+              : formatAuthors(item.authors || [])) +
+            "</p>",
+          '<p class="publication-venue">' +
+            escapeHtml(item.venue || "") +
+            " · " +
+            escapeHtml(item.type || "") +
+            "</p>",
           '<div class="detail-row">',
           links ? '<div class="publication-links">' + links + "</div>" : "",
           hasDetails
             ? [
-                '<button class="detail-toggle" type="button" aria-expanded="false" aria-controls="' + detailId + '">',
-                '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>',
-                "Details",
+                '<button class="detail-toggle" type="button" aria-expanded="false" aria-controls="' +
+                  detailId +
+                  '">',
+                item.abstract ? "Details & citation" : "Cite / BibTeX",
                 "</button>",
               ].join("")
             : "",
           "</div>",
           hasDetails
-            ? '<div class="detail-panel" id="' + detailId + '" hidden>' + abstractBlock + bibtexBlock + "</div>"
+            ? '<div class="detail-panel" id="' +
+              detailId +
+              '" hidden>' +
+              abstractBlock +
+              bibtexBlock +
+              "</div>"
             : "",
           "</div>",
           "</li>",
@@ -131,7 +161,12 @@ import publicationData from "./publication-data.js";
         return true;
       }
 
-      const haystack = [item.title, item.venue, item.year, ...(item.authors || [])]
+      const haystack = [
+        item.title,
+        item.venue,
+        item.year,
+        ...(item.authors || []),
+      ]
         .map(function normalize(part) {
           return String(part || "").toLowerCase();
         })
@@ -157,7 +192,9 @@ import publicationData from "./publication-data.js";
     textarea.select();
     const copied = document.execCommand("copy");
     textarea.remove();
-    return copied ? Promise.resolve() : Promise.reject(new Error("Copy unavailable"));
+    return copied
+      ? Promise.resolve()
+      : Promise.reject(new Error("Copy unavailable"));
   }
 
   listRoot.addEventListener("click", function onListClick(event) {
@@ -187,22 +224,30 @@ import publicationData from "./publication-data.js";
     }
 
     const originalText = copyButton.textContent;
-    copyText(target.textContent || "").then(function onCopied() {
-      copyButton.textContent = "Copied";
-      window.setTimeout(function restoreLabel() {
-        copyButton.textContent = originalText;
-      }, 1200);
-    }).catch(function () {
-      copyButton.textContent = "Select and copy the citation below";
-    });
+    copyText(target.textContent || "")
+      .then(function onCopied() {
+        copyButton.textContent = "Copied";
+        window.setTimeout(function restoreLabel() {
+          copyButton.textContent = originalText;
+        }, 1200);
+      })
+      .catch(function () {
+        copyButton.textContent = "Select and copy the citation below";
+      });
   });
 
   typeFilter.addEventListener("change", applyFilters);
   searchFilter.addEventListener("input", applyFilters);
 
   highlightedName = publicationData.nameToHighlight || "";
-  allItems = (publicationData.publications || []).slice().sort((a, b) => Number(b.year) - Number(a.year));
+  allItems = (publicationData.publications || [])
+    .slice()
+    .sort((a, b) => Number(b.year) - Number(a.year));
   document.querySelector(".archive-controls").hidden = false;
-  typeFilter.replaceChildren(...["All", ...new Set(allItems.map(item => item.type))].map(type => new Option(type, type)));
+  typeFilter.replaceChildren(
+    ...["All", ...new Set(allItems.map((item) => item.type))].map(
+      (type) => new Option(type, type),
+    ),
+  );
   applyFilters();
 })();
