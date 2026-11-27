@@ -1,0 +1,275 @@
+{
+  "name": "Matteo Ercolino",
+  "role": "PhD student in Computer Science",
+  "institution": "University of Salerno",
+  "email": "mercolino@unisa.it",
+  "site": "https://matthew-2000.github.io",
+  "source": "Matteo_Ercolino_CV_En_Research.pdf, supplied by Matteo Ercolino on 27 November 2026",
+  "links": {
+    "github": "https://github.com/matthew-2000",
+    "linkedin": "https://www.linkedin.com/in/matteo-ercolino-b40054211/",
+    "orcid": "https://orcid.org/0009-0000-0594-6151",
+    "lab": "https://labgis.di.unisa.it/",
+    "supervisor": "https://docenti.unisa.it/004827/en/home"
+  },
+  "work": [
+    {
+      "id": "carta-natura",
+      "title": "Carta Natura",
+      "period": "2026",
+      "role": "WebGIS design & development",
+      "description": "An experimental WebGIS for forest-area analysis and the economic valuation of sequestered CO₂. I designed and developed the system, integrating an LLM-based interface for GIS operations and scenario comparison.",
+      "technologies": ["Python", "Django", "Leaflet", "OpenAI API", "GeoAI"],
+      "links": []
+    },
+    {
+      "id": "campus",
+      "title": "CampUs Unisa",
+      "period": "Mar 2020 – Present",
+      "role": "Founder & developer",
+      "description": "An iOS and Android application helping University of Salerno students manage their academic life. I founded and develop the app, bringing together mobile interfaces and the services students use each day.",
+      "note": "More than 30,000 downloads and 1,000+ daily active users (research CV, November 2026).",
+      "technologies": [
+        "Swift",
+        "UIKit",
+        "SwiftUI",
+        "Java",
+        "Kotlin",
+        "Firebase"
+      ],
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/it/app/campus-unisa/id1519983095"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.silvered.campus"
+        }
+      ]
+    },
+    {
+      "id": "inmediarsi",
+      "title": "InMediArSI",
+      "period": "Aug 2025 – Jan 2026",
+      "role": "Web Developer · Independent contractor",
+      "description": "As an independent contractor for the PRIN 2022 MediArSI research project, I developed a responsive web application for geolocating and exploring artistic patronage in Southern Italy between the 11th and 13th centuries.",
+      "technologies": [],
+      "links": [
+        {
+          "label": "Project website",
+          "url": "https://www.inmediarsi.it"
+        }
+      ],
+      "institution": "DISPAC · University of Salerno, Italy"
+    },
+    {
+      "id": "class",
+      "title": "CLASS",
+      "period": "Dec 2023 – Oct 2024",
+      "role": "Virtual Reality Software Developer",
+      "description": "I developed a Meta Quest application based on Rational Emotive Behavior Therapy (REBT), designed to support metacognitive skills through self-observation scenarios and guided interaction.",
+      "technologies": ["Unity", "VR", "Oculus SDK", "Meta Quest"],
+      "links": [
+        {
+          "label": "Meta Quest Store",
+          "url": "https://www.meta.com/experiences/27531600243090916/"
+        }
+      ],
+      "institution": "Fondazione Formit – UNINT · Rome, Italy"
+    },
+    {
+      "id": "wakeapp",
+      "title": "WakeApp",
+      "period": "Sep 2022 – Feb 2023",
+      "role": "Developer · AI & emotion recognition",
+      "description": "A support-system project for people with major depressive disorder, using AI and emotion-recognition algorithms applied to video and audio. Winner of the Giuria Coach award at the ninth APP Challenge.",
+      "technologies": ["Python", "Flask", "Flutter", "Dart"],
+      "links": [
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/matthew-2000/WakeApp"
+        }
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "ercolino2026affect",
+      "type": "Journal article",
+      "year": "2026",
+      "title": "Affect-aware conversational adaptation in mixed reality procedural tasks",
+      "authors": "Andrea Antonio Cantone, Matteo Ercolino, Monica Sebillo and Giuliana Vitiello",
+      "venue": "Journal of Ambient Intelligence and Humanized Computing",
+      "doi": "10.1007/s12652-026-05125-z",
+      "bibtex": "@article{ercolino2026affect,\n  author = {Cantone, Andrea Antonio and Ercolino, Matteo and Sebillo, Monica and Vitiello, Giuliana},\n  title = {Affect-aware conversational adaptation in mixed reality procedural tasks},\n  journal = {Journal of Ambient Intelligence and Humanized Computing},\n  year = {2026},\n  doi = {10.1007/s12652-026-05125-z}\n}",
+      "date": "September 2026"
+    },
+    {
+      "id": "ercolino2023objects",
+      "type": "Conference paper",
+      "year": "2023",
+      "title": "Designing Virtual Interactive Objects to Enhance Visitors’ Experience in Cultural Exhibits",
+      "authors": "Andrea Antonio Cantone, Matteo Ercolino, Marco Romano and Giuliana Vitiello",
+      "venue": "Proceedings of the 2nd International Conference of the ACM Greek SIGCHI Chapter (CHIGREECE ’23) · Article 20, pp. 1–5",
+      "doi": "10.1145/3609987.3610110",
+      "bibtex": "@inproceedings{ercolino2023objects,\n  author = {Cantone, Andrea Antonio and Ercolino, Matteo and Romano, Marco and Vitiello, Giuliana},\n  title = {Designing Virtual Interactive Objects to Enhance Visitors' Experience in Cultural Exhibits},\n  booktitle = {Proceedings of the 2nd International Conference of the ACM Greek SIGCHI Chapter},\n  year = {2023},\n  pages = {1--5},\n  articleno = {20},\n  doi = {10.1145/3609987.3610110}\n}",
+      "date": "September 2023"
+    }
+  ],
+  "education": [
+    {
+      "title": "PhD in Computer Science",
+      "period": "2025 – Present",
+      "institution": "University of Salerno · Fisciano, Italy",
+      "description": "Research project: AI-powered Digital Twins for Sustainable Urban Transformation. Supervisor: Prof. Monica M. L. Sebillo. Laboratory of Geographic Information Systems (LabGIS), Department of Computer Science."
+    },
+    {
+      "title": "MSc in Computer Science",
+      "period": "2022 – 2025",
+      "institution": "University of Salerno · Fisciano, Italy",
+      "description": "Software Engineering & IT Management. 110/110 cum laude. Thesis: Adaptive Virtual Agents: Study and Design of Conversational Agents in Extended Reality."
+    },
+    {
+      "title": "BSc in Computer Science",
+      "period": "2018 – 2022",
+      "institution": "University of Salerno · Fisciano, Italy",
+      "description": "95/110. Thesis: Design and Development of an Augmented Reality Application for User Engagement in Cultural Environments."
+    }
+  ],
+  "teaching": {
+    "title": "Instructor for professional training courses",
+    "period": "Nov 2024 – Dec 2025",
+    "institution": "UNINT School of Advanced Education · University of International Studies of Rome, Italy",
+    "description": "Introduction to Programming with Python and Python Programming for Cybersecurity (Ethical Hacking). Designed teaching materials and practical exercises, and supported students."
+  },
+  "interests": [
+    "AI-powered digital twins & agents",
+    "GeoAI & WebGIS",
+    "HCI & Human–GIS interaction",
+    "Human–AI interaction & XAI",
+    "Conversational interfaces & LLMs",
+    "Extended Reality"
+  ],
+  "about": [
+    "I’m a PhD student in Computer Science at the University of Salerno. My research investigates AI-powered digital twins for sustainable urban transformation.",
+    "I work across geospatial systems, artificial intelligence and human-centred computing, alongside hands-on development of web, mobile and immersive applications."
+  ],
+  "reviewing": [
+    {
+      "venue": "ISMAR 2026",
+      "description": "Reviewer, Demonstrations track. Two submissions reviewed."
+    },
+    {
+      "venue": "Mensch und Computer 2026",
+      "description": "Reviewer, Short Papers track. One submission reviewed."
+    }
+  ],
+  "memberships": [
+    {
+      "name": "AMFM GIS Italia",
+      "period": "2026 – Present",
+      "description": "Member",
+      "url": "https://www.amfm.it/"
+    }
+  ],
+  "technicalSkills": [
+    {
+      "area": "Software development",
+      "details": ["Advanced · 8+ years."]
+    },
+    {
+      "area": "Programming",
+      "details": [
+        "Python: advanced · 5+ years.",
+        "Java / Kotlin: proficient · 8+ years.",
+        "Additional language: Dart."
+      ]
+    },
+    {
+      "area": "Artificial intelligence",
+      "details": ["AI & LLM integration: advanced (research).", "OpenAI API."]
+    },
+    {
+      "area": "Geospatial systems",
+      "details": ["GeoAI & WebGIS: intermediate (research).", "Leaflet."]
+    },
+    {
+      "area": "Extended Reality",
+      "details": [
+        "Proficient · 4+ years.",
+        "Unity, Meta Quest, Oculus SDK; VR, AR and MR applications."
+      ]
+    },
+    {
+      "area": "Web & backend",
+      "details": [
+        "JavaScript / React: intermediate · 6+ years.",
+        "Django, Flask, FastAPI."
+      ]
+    },
+    {
+      "area": "Mobile development",
+      "details": [
+        "Mobile development: advanced · 6+ years.",
+        "Swift / iOS: proficient · 6+ years.",
+        "UIKit, SwiftUI, Flutter."
+      ]
+    },
+    {
+      "area": "Data & development tools",
+      "details": [
+        "Firebase, MongoDB, MySQL, Docker, Git/GitHub, Railway, Figma."
+      ]
+    }
+  ],
+  "languagesDetailed": [
+    {
+      "name": "Italian",
+      "description": "Native speaker."
+    },
+    {
+      "name": "English",
+      "description": "C1. Advanced reading and writing; good spoken proficiency."
+    }
+  ],
+  "professionalSkills": [
+    {
+      "name": "Communication",
+      "description": "I adapt technical and scientific explanations to the context and audience. My experience includes collaborating with students, researchers and interdisciplinary teams, and teaching Python and cybersecurity courses at UNINT."
+    },
+    {
+      "name": "Leadership",
+      "description": "I have coordinated project and development activities, helped set priorities and drawn on team members’ different skills and expertise. This includes development work in CampUs Unisa and service on the Executive Committee of the Forum Giovani Monteforte Irpino."
+    },
+    {
+      "name": "Organization",
+      "description": "I manage research activities, software development, experiments and deadlines with attention to both overall objectives and operational details. This includes PhD research, application development and preparation of UNINT teaching materials and practical exercises."
+    },
+    {
+      "name": "Problem solving",
+      "description": "I take an analytical, iterative approach: designing a solution, implementing it, validating the results and refining it using the evidence collected. I applied this approach in the conversational WebGIS for Carta Natura, connecting GIS operations with an LLM-based interface."
+    },
+    {
+      "name": "Collaboration",
+      "description": "I work in interdisciplinary teams combining computer science, HCI, AI, XR and different application domains, including cultural heritage in InMediArSI and metacognitive training in CLASS."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Forum Giovani Monteforte Irpino",
+      "period": "2026 – Present",
+      "description": "Member of the Executive Committee, contributing to cultural, sports and community initiatives for young people."
+    },
+    {
+      "title": "National Civil Service",
+      "period": "2018 – 2020",
+      "description": "Municipality of Monteforte Irpino (Avellino). Collaborator in the Noi giovani risorse per Monteforte project, supporting cultural and social initiatives."
+    },
+    {
+      "title": "Music",
+      "period": "",
+      "description": "Music enthusiast and bass guitarist in a pop/rock band, with live performances in the province of Avellino."
+    }
+  ]
+}

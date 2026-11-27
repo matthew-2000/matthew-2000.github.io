@@ -1,0 +1,184 @@
+{
+  "role": "Dottorando in Informatica",
+  "institution": "Università degli Studi di Salerno",
+  "interests": [
+    "Digital twin e agenti basati sull’AI",
+    "GeoAI e WebGIS",
+    "HCI e interazione uomo–GIS",
+    "Interazione uomo–AI e XAI",
+    "Interfacce conversazionali e LLM",
+    "Realtà estesa"
+  ],
+  "about": [
+    "Sono un dottorando in Informatica all’Università degli Studi di Salerno. La mia ricerca riguarda i digital twin basati sull’intelligenza artificiale per la trasformazione urbana sostenibile.",
+    "Mi occupo di sistemi geospaziali, intelligenza artificiale e informatica centrata sulle persone, affiancando alla ricerca lo sviluppo di applicazioni web, mobili e immersive."
+  ],
+  "work": [
+    {
+      "period": "2026",
+      "role": "Progettazione e sviluppo WebGIS",
+      "description": "Un WebGIS sperimentale per l’analisi delle aree forestali e la valutazione economica della CO₂ sequestrata. Ho progettato e sviluppato il sistema, integrando un’interfaccia basata su LLM per le operazioni GIS e il confronto tra scenari."
+    },
+    {
+      "period": "Mar 2020 – Presente",
+      "role": "Fondatore e sviluppatore",
+      "description": "Un’applicazione iOS e Android che aiuta gli studenti dell’Università di Salerno a gestire la propria vita accademica. Ho fondato l’app e ne seguo lo sviluppo, collegando le interfacce mobili ai servizi utilizzati ogni giorno dagli studenti.",
+      "note": "Oltre 30.000 download e più di 1.000 utenti attivi al giorno (CV di ricerca, novembre 2026)."
+    },
+    {
+      "period": "Ago 2025 – Gen 2026",
+      "role": "Sviluppatore web · Collaborazione autonoma",
+      "institution": "DISPAC · Università degli Studi di Salerno, Italia",
+      "description": "Nell’ambito del progetto di ricerca PRIN 2022 MediArSI, ho sviluppato come collaboratore autonomo un’applicazione web responsive per la geolocalizzazione e l’esplorazione della committenza artistica nell’Italia meridionale tra l’XI e il XIII secolo.",
+      "links": [{ "label": "Sito del progetto" }]
+    },
+    {
+      "period": "Dic 2023 – Ott 2024",
+      "role": "Sviluppatore software per la realtà virtuale",
+      "institution": "Fondazione Formit – UNINT · Roma, Italia",
+      "description": "Ho sviluppato un’applicazione per Meta Quest basata sulla terapia razionale emotiva comportamentale (REBT), progettata per sostenere le competenze metacognitive attraverso scenari di auto-osservazione e interazione guidata."
+    },
+    {
+      "period": "Set 2022 – Feb 2023",
+      "role": "Sviluppatore · AI e riconoscimento delle emozioni",
+      "description": "Un progetto di supporto per persone con disturbo depressivo maggiore, che utilizza AI e algoritmi di riconoscimento delle emozioni applicati a video e audio. Vincitore del premio Giuria Coach alla nona edizione dell’APP Challenge.",
+      "links": [{ "label": "Codice su GitHub" }]
+    }
+  ],
+  "publications": [
+    { "type": "Articolo in rivista", "date": "Settembre 2026" },
+    { "type": "Contributo a convegno", "date": "Settembre 2023" }
+  ],
+  "education": [
+    {
+      "title": "Dottorato in Informatica",
+      "period": "2025 – Presente",
+      "institution": "Università degli Studi di Salerno · Fisciano, Italia",
+      "description": "Progetto di ricerca: AI-powered Digital Twins for Sustainable Urban Transformation. Supervisore: Prof.ssa Monica M. L. Sebillo. Laboratorio di Sistemi Informativi Geografici (LabGIS), Dipartimento di Informatica."
+    },
+    {
+      "title": "Laurea magistrale in Informatica",
+      "period": "2022 – 2025",
+      "institution": "Università degli Studi di Salerno · Fisciano, Italia",
+      "description": "Curriculum Software Engineering & IT Management. Voto: 110/110 e lode. Tesi: Adaptive Virtual Agents: Study and Design of Conversational Agents in Extended Reality."
+    },
+    {
+      "title": "Laurea triennale in Informatica",
+      "period": "2018 – 2022",
+      "institution": "Università degli Studi di Salerno · Fisciano, Italia",
+      "description": "Voto: 95/110. Tesi: Design and Development of an Augmented Reality Application for User Engagement in Cultural Environments."
+    }
+  ],
+  "teaching": {
+    "title": "Docente in corsi di formazione professionale",
+    "period": "Nov 2024 – Dic 2025",
+    "institution": "Scuola di Alta Formazione UNINT · Università degli Studi Internazionali di Roma, Italia",
+    "description": "Corsi Introduction to Programming with Python e Python Programming for Cybersecurity (Ethical Hacking). Ho progettato materiali didattici ed esercitazioni pratiche e fornito supporto agli studenti."
+  },
+  "reviewing": [
+    {
+      "description": "Revisore per la sezione Demonstrations. Due contributi valutati."
+    },
+    {
+      "description": "Revisore per la sezione Short Papers. Un contributo valutato."
+    }
+  ],
+  "memberships": [{ "period": "2026 – Presente", "description": "Socio" }],
+  "technicalSkills": [
+    {
+      "area": "Sviluppo software",
+      "details": ["Livello avanzato · Oltre 8 anni."]
+    },
+    {
+      "area": "Programmazione",
+      "details": [
+        "Python: livello avanzato · Oltre 5 anni.",
+        "Java / Kotlin: buona padronanza · Oltre 8 anni.",
+        "Altro linguaggio: Dart."
+      ]
+    },
+    {
+      "area": "Intelligenza artificiale",
+      "details": [
+        "Integrazione di AI e LLM: livello avanzato (ricerca).",
+        "OpenAI API."
+      ]
+    },
+    {
+      "area": "Sistemi geospaziali",
+      "details": ["GeoAI e WebGIS: livello intermedio (ricerca).", "Leaflet."]
+    },
+    {
+      "area": "Realtà estesa",
+      "details": [
+        "Buona padronanza · Oltre 4 anni.",
+        "Unity, Meta Quest, Oculus SDK; applicazioni VR, AR e MR."
+      ]
+    },
+    {
+      "area": "Web e backend",
+      "details": [
+        "JavaScript / React: livello intermedio · Oltre 6 anni.",
+        "Django, Flask, FastAPI."
+      ]
+    },
+    {
+      "area": "Sviluppo mobile",
+      "details": [
+        "Sviluppo mobile: livello avanzato · Oltre 6 anni.",
+        "Swift / iOS: buona padronanza · Oltre 6 anni.",
+        "UIKit, SwiftUI, Flutter."
+      ]
+    },
+    {
+      "area": "Dati e strumenti di sviluppo",
+      "details": [
+        "Firebase, MongoDB, MySQL, Docker, Git/GitHub, Railway, Figma."
+      ]
+    }
+  ],
+  "languagesDetailed": [
+    { "name": "Italiano", "description": "Madrelingua." },
+    {
+      "name": "Inglese",
+      "description": "C1. Lettura e scrittura avanzate; buona competenza orale."
+    }
+  ],
+  "professionalSkills": [
+    {
+      "name": "Comunicazione",
+      "description": "Adatto le spiegazioni tecniche e scientifiche al contesto e alle persone a cui mi rivolgo. Ho collaborato con studenti, ricercatori e gruppi interdisciplinari e insegnato nei corsi di Python e cybersecurity di UNINT."
+    },
+    {
+      "name": "Leadership",
+      "description": "Ho coordinato attività progettuali e di sviluppo, contribuito a definire le priorità e valorizzato le diverse competenze dei membri del gruppo. Queste esperienze comprendono lo sviluppo di CampUs Unisa e la partecipazione al Comitato Esecutivo del Forum Giovani Monteforte Irpino."
+    },
+    {
+      "name": "Organizzazione",
+      "description": "Gestisco attività di ricerca, sviluppo software, esperimenti e scadenze con attenzione sia agli obiettivi generali sia ai dettagli operativi. Questo comprende la ricerca di dottorato, lo sviluppo di applicazioni e la preparazione di materiali didattici ed esercitazioni pratiche per UNINT."
+    },
+    {
+      "name": "Risoluzione dei problemi",
+      "description": "Adotto un approccio analitico e iterativo: progetto una soluzione, la implemento, ne verifico i risultati e la affino sulla base delle evidenze raccolte. Ho applicato questo metodo nel WebGIS conversazionale per Carta Natura, collegando le operazioni GIS a un’interfaccia basata su LLM."
+    },
+    {
+      "name": "Collaborazione",
+      "description": "Lavoro in gruppi interdisciplinari che uniscono informatica, HCI, AI, XR e diversi ambiti applicativi, tra cui il patrimonio culturale in InMediArSI e la formazione metacognitiva in CLASS."
+    }
+  ],
+  "activities": [
+    {
+      "period": "2026 – Presente",
+      "description": "Membro del Comitato Esecutivo, con un contributo all’organizzazione di iniziative culturali, sportive e sociali rivolte ai giovani."
+    },
+    {
+      "title": "Servizio civile nazionale",
+      "period": "2018 – 2020",
+      "description": "Comune di Monteforte Irpino (Avellino). Collaboratore nel progetto Noi giovani risorse per Monteforte, a supporto dell’organizzazione di iniziative culturali e sociali."
+    },
+    {
+      "title": "Musica",
+      "description": "Appassionato di musica e bassista in una band pop/rock, con esibizioni dal vivo nella provincia di Avellino."
+    }
+  ]
+}

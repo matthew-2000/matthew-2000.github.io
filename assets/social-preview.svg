@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f2f3ed"/>
+  <g fill="none" stroke="#b34225" stroke-width="7"><path d="M96 49H63v74h33M133 49h33v74h-33"/></g>
+  <path d="M60 154h1080M60 560h1080" stroke="#183d32"/>
+  <g fill="#183d32" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-8"><text x="54" y="320" font-size="144">Matteo</text><text x="54" y="465" font-size="144">Ercolino<tspan fill="#b34225">.</tspan></text></g>
+  <g fill="#183d32" font-family="Arial,sans-serif" font-size="22"><text x="222" y="95">Research &amp; Software</text><text x="790" y="280">AI &amp; urban digital twins.</text><text x="790" y="318">Geospatial systems.</text><text x="790" y="356">Human-centred computing.</text><text x="60" y="604" font-size="20">PhD student in Computer Science · University of Salerno</text></g>
+</svg>

@@ -1,46 +1,82 @@
-# Matteo Ercolino — personal research website
+# Matteo Ercolino — Research & Software
 
-A static, English-language academic site built with semantic HTML, CSS, and a small amount of JavaScript. Vite bundles three routes: `/`, `/publications/`, and `/cv/`.
+A compact, bilingual academic website, rebuilt from a blank page. A persistent profile sits beside one continuous reading column. All professional CV entries are included: research interests, publications, experience, projects, teaching, education, technical and professional skills, languages, reviewing, membership, community activities and music.
 
-## Development
+The visual identity uses cool ivory, forest green and burnt orange, Space Grotesk and IBM Plex Mono, with one small architectural study. The structure takes its cue from [comarios.com](https://www.comarios.com/), as requested; its content and assets are not reused.
+
+## Run locally
+
+Requires Node.js 22 or later. No npm dependencies are needed.
 
 ```sh
-npm ci
 npm run dev
+```
+
+Open [localhost:4174](http://localhost:4174). Changes in `src/` and `content/` trigger a rebuild; refresh the browser to see them. To use another port: `PORT=4180 npm run dev`.
+
+```sh
 npm run build
+npm run check
 npm run preview
 ```
 
-Deploy the contents of `dist/`. The build includes the PDFs and SVG assets, robots.txt, and sitemap.xml. The former Forum dei Giovani page and its assets have been removed.
+`check` builds the site and checks every local link and anchor, metadata, JSON-LD, unique IDs, asset references, absence of legacy assets and full coverage of the CV content model.
 
-## Updating content
+## Languages
 
-- `data/research-story.json`: research interests.
-- `data/publications.json`: publications and thesis, with explicit type and year. Optional `abstract` and verified `bibtex` enable the archive’s Details control.
-- `data/projects.json`: research/development projects and links. Optional `featured`, `summary`, `illustration`, and `illustrationCaption` fields select the home’s two featured systems; full descriptions remain available in the project notes below.
-- `data/cv.json`: education, research/development, teaching, academic service, technical skills, and languages.
-- `index.html`: introduction, background, contact, and profile links.
+The English version is at `/`; the Italian version is at `/it/`. Visitors switch with the visible EN/IT links, which preserve the current section when JavaScript is available. Both are complete static HTML pages with their own canonical URL, language metadata and reciprocal hreflang links.
 
-Run `npm run content` after editing JSON. This regenerates only the `generated:` blocks in the three HTML files, preserving hand-written content around them. It also generates `scripts/publication-data.js`, so publication filtering works both in the Vite build and when GitHub Pages serves the repository directly. It also runs automatically before development and production builds. During an existing dev session, rerun it after changing JSON. Commit the updated HTML along with the data. Content remains readable and navigation works without JavaScript; publication search and type filters are progressive enhancements.
+Paper and thesis titles remain in their original language. The downloadable CV is the original English attachment in both versions.
 
-## Content to complete
+## Edit content
 
-- Publication metadata was verified on 22 September 2026 against Springer, the CHIGREECE conference website, and Crossref. The record includes the 2026 journal article, the 2025 MSc thesis, and the 2023 conference paper. Both papers have complete ordered author lists and BibTeX generated from verified metadata; source URLs are stored per record in `data/publications.json`. Google Scholar was inaccessible to the web reader, so the records were checked against publisher and institutional sources.
-- The new article: https://link.springer.com/article/10.1007/s12652-026-05125-z (also https://www.iris.unisa.it/handle/11386/4959415).
-- The conference paper: https://chigreece.gr/2023/program/list-of-papers/21/.
-- Add project demo/repository links, screenshots, or newer publications only when available and verified. No project URLs or research results have been inferred.
-- The downloadable English research CV was supplied on 30 October 2026 and is stored at `assets/Matteo-Ercolino-CV.pdf`. The site reflects its LabGIS affiliation and PhD supervisor, research interests, experience, teaching, peer review, AMFM GIS Italia membership, technical skills, and languages. WakeApp’s award is recorded as the 9th APP Challenge. InMediArSI and CampUs store links were extracted from the PDF; CampUs usage figures are attributed to the supplied CV. Publication metadata already matched the new CV and was retained.
+`content/profile.json` is the single content source. It was transcribed from the research CV supplied by Matteo on 27 November 2026. Research interests also incorporate his explicit brief, including agents and XAI. No biographical information comes from the former website.
 
-## Design and accessibility
+- `work`: all professional experiences and all three projects. The `id` determines whether an item appears under Experience or Projects.
+- `publications`: full author order, venue, month/year, DOI and BibTeX.
+- `education`, `teaching`: complete CV entries, including grades and thesis titles.
+- `technicalSkills`, `professionalSkills`, `languagesDetailed`: all categories and qualifications from the CV.
+- `reviewing`, `memberships`, `activities`: all remaining professional and extracurricular entries.
 
-Research and publications precede projects and background. The academic site uses English consistently. Layouts adapt to mobile, navigation supports keyboard use and Escape, content has visible focus states, motion respects reduced-motion settings, and the CV includes a print stylesheet.
+Dates, proficiency levels and usage figures are snapshots from the November 2026 CV. Update them deliberately. Carta Natura has no public URL in the supplied CV, so its entry does not invent a link.
 
-Metadata and sitemap use `https://matthew-2000.github.io`; update these if the canonical domain changes.
+Italian text lives in `content/it.json`, as an overlay on the shared source: common links, identifiers, technologies and bibliographic records are not duplicated. Keep translation arrays in the same order and length as the source; the build validates their alignment. UI labels are in `src/i18n.mjs`.
 
-## Academic Dossier design
+Edit layout in `src/templates.mjs`, styling in `src/site.css`, and optional interaction in `src/site.js`. Generated HTML and `assets/site.css` / `assets/site.js` are overwritten by the build; edit their source instead.
 
-Home, publications, and CV share a generated identity rail and a white/ink/burgundy editorial system. The rail becomes a compact header with an accessible menu on smaller screens. The home leads with the latest publication and featured projects, followed by the research trajectory and complete research/development content. The CV retains its section anchors and offers the original English PDF.
+## Original CV download
 
-`styles/fonts.css` serves Instrument Serif and Source Sans 3 locally as WOFF2; license texts are in `assets/fonts/`. The three small WebP illustrations are explicitly conceptual, rather than screenshots or research results. No animation or smooth scrolling is required. The existing PDFs, routes, DOI links, and project/store URLs are preserved.
+`assets/Matteo-Ercolino-CV.pdf` is downloaded directly from Matteo’s Overleaf project. Only the three colour definitions were changed to match the site: burnt orange (179,66,37), forest green (24,61,50) and pale ivory (242,243,237). Text, typography and layout were left unchanged. Both pages’ extracted text was verified identical to the supplied original.
+To update it, copy the new original PDF to that path and run `npm run build`. There is no PDF generator or PDF-generation dependency. Personal contact details from the attachment are not transcribed onto the web page.
 
-The shared rail is authored in `scripts/generate-content.mjs`; edit its template rather than the generated HTML. All data-driven blocks are still regenerated by `npm run content` and before dev/build. `design-qa.md` records comparison with the selected visual direction and validation evidence.
+## GitHub Pages
+
+The canonical origin remains `https://matthew-2000.github.io`. No custom domain file was present.
+
+The build writes both a ready-to-publish `dist/` and generated files at the repository root. This preserves compatibility with a GitHub Pages branch/root publishing source. Commit the regenerated HTML, CSS, JS and public assets alongside their sources. Alternatively, publish the contents of `dist/` through an existing deployment pipeline. `.nojekyll` allows direct static publication.
+
+The former `/publications/` and `/cv/` URLs redirect to the relevant sections of the single page. A standalone `404.html` handles missing URLs. The sitemap contains both language versions, not redirect pages.
+
+See [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) for publishing sources and static hosting.
+
+## Accessibility and assets
+
+Both language versions, navigation, links, downloads and BibTeX disclosures work without JavaScript. JavaScript adds active navigation and preserves the current section when switching language. BibTeX references are readable, selectable and downloadable through native browser controls. There is no client-side router, tracking, cookie banner or remote font request.
+
+Keyboard focus is visible and a skip link reaches the main content. Native anchor navigation is immediate. Link motion respects [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion). Section tracking uses [Intersection Observer](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API).
+
+- `assets/spatial-study-640.webp`: AI-generated abstract editorial artwork, not a research output or data visualization; 14 KB.
+- `assets/fonts/`: locally hosted font subsets with their OFL licenses.
+- `assets/favicon.svg`: source for the PNG favicon and touch icon.
+- `assets/social-preview.svg`: editable source for the 1200 × 630 PNG social preview.
+- `assets/matteo-ercolino-publications.bib`: generated from the publication records.
+
+Bibliographic identifiers were checked against the publisher and Crossref. LabGIS, the supervisor page, ORCID, GitHub, AMFM, InMediArSI and the app-store URLs returned successful HTTP responses. LinkedIn does not support the automated HEAD check; its URL is preserved exactly from the CV.
+
+### Artwork provenance
+
+The production artwork is `assets/spatial-study-640.webp`. It was created with the built-in ImageGen tool, using the initial visual concept as a reference, then resized and encoded as WebP. It is abstract editorial artwork, not a representation of an actual research result.
+
+Production asset prompt:
+
+> Use case: precise-object-edit. Edit the reference website screenshot into a standalone production hero ASSET ONLY. Keep precisely the elegant architectural sculpture of intersecting planes shown on the right of the reference: orange vertical plane with square aperture, sage green vertical plane with square aperture, orange horizontal plane and pale off-white lower horizontal plane with apertures, translucent upper horizontal sheet. Keep same material, proportions, warm soft light, precise perspective and grounded contact shadow. Remove ALL website text, logo, navigation, rules and UI. Recompose sculpture centered in square image with sculpture at 85% width and 86% height, on seamless absolutely uniform cool pale ivory background #f2f3ed, no visible horizon or vignette, no background texture; soft contact shadow near base only. Preserve the sculpture as a coherent real studio model made from coloured architectural board with thin subtle texture. No extra objects, no lettering, no diagrams. This is abstract editorial art, not a scientific visualization. Resolution at least 1536 square.
