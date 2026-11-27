@@ -26,6 +26,10 @@ export function mergeTranslation(source, translated) {
 
 export const ui = {
   en: {
+    themeLabel: "Choose colour theme",
+    themeAuto: "System",
+    themeLight: "Light",
+    themeDark: "Dark",
     about: "About",
     aboutMe: "About me",
     publications: "Publications",
@@ -74,6 +78,10 @@ export const ui = {
     background: "background",
   },
   it: {
+    themeLabel: "Scegli il tema",
+    themeAuto: "Automatico",
+    themeLight: "Chiaro",
+    themeDark: "Scuro",
     about: "Profilo",
     aboutMe: "Profilo",
     publications: "Pubblicazioni",

@@ -34,6 +34,7 @@ export async function build() {
   await mkdir(resolve(root, "assets"), { recursive: true });
   await cp(resolve(root, "src/site.css"), resolve(root, "assets/site.css"));
   await cp(resolve(root, "src/site.js"), resolve(root, "assets/site.js"));
+  await cp(resolve(root, "src/theme.js"), resolve(root, "assets/theme.js"));
   await writeFile(
     resolve(root, "assets/matteo-ercolino-publications.bib"),
     profile.publications.map((p) => p.bibtex).join("\n\n") + "\n",
