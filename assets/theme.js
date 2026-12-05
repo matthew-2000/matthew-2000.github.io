@@ -1,6 +1,7 @@
 // Runs before styles so a saved preference never flashes the opposite theme.
 (() => {
   const root = document.documentElement;
+  root.classList.add("js");
   const system = window.matchMedia("(prefers-color-scheme: dark)");
   const key = "matteo-theme";
   const valid = (value) => (["light", "dark"].includes(value) ? value : "auto");
@@ -15,7 +16,7 @@
     root.dataset.themeMode = choice;
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", theme === "dark" ? "#121a17" : "#f5f3ec");
+      ?.setAttribute("content", theme === "dark" ? "#100f0d" : "#f6f3ec");
     document.querySelectorAll("[data-theme-choice]").forEach((button) => {
       button.setAttribute(
         "aria-pressed",
