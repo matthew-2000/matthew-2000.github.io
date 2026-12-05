@@ -160,7 +160,7 @@ assert.ok(
 );
 for (const file of [
   "assets/Matteo-Ercolino-CV.pdf",
-  "assets/spatial-study-640.webp",
+  "assets/fonts/source-serif-4.woff2",
   "assets/social-preview.png",
 ])
   assert.ok((await stat(resolve(output, file))).size > 1000);

@@ -15,7 +15,7 @@
     root.dataset.themeMode = choice;
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", theme === "dark" ? "#101f1a" : "#f2f3ed");
+      ?.setAttribute("content", theme === "dark" ? "#121a17" : "#f5f3ec");
     document.querySelectorAll("[data-theme-choice]").forEach((button) => {
       button.setAttribute(
         "aria-pressed",
