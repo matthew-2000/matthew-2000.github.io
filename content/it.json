@@ -46,6 +46,12 @@
     }
   ],
   "publications": [
+    {
+      "type": "Contributo a convegno",
+      "date": "Novembre 2026",
+      "venue": "ASITA 2026 · Bologna, Italia",
+      "note": "Presentazione orale. Full paper inviato per la pubblicazione negli atti Springer."
+    },
     { "type": "Articolo in rivista", "date": "Settembre 2026" },
     { "type": "Contributo a convegno", "date": "Settembre 2023" }
   ],
@@ -76,6 +82,9 @@
     "description": "Corsi Introduction to Programming with Python e Python Programming for Cybersecurity (Ethical Hacking). Ho progettato materiali didattici ed esercitazioni pratiche e fornito supporto agli studenti."
   },
   "reviewing": [
+    {
+      "description": "Revisore per la rivista Springer Nature. Un manoscritto valutato."
+    },
     {
       "description": "Revisore per la sezione Demonstrations. Due contributi valutati."
     },
@@ -182,3 +191,4 @@
     }
   ]
 }
+

@@ -4,7 +4,7 @@
   "institution": "University of Salerno",
   "email": "mercolino@unisa.it",
   "site": "https://matthew-2000.github.io",
-  "source": "Matteo_Ercolino_CV_En_Research.pdf, supplied by Matteo Ercolino on 27 November 2026",
+  "source": "Matteo_Ercolino_CV_En_Research, Overleaf, updated 11 December 2026",
   "links": {
     "github": "https://github.com/matthew-2000",
     "linkedin": "https://www.linkedin.com/in/matteo-ercolino-b40054211/",
@@ -95,6 +95,18 @@
   ],
   "publications": [
     {
+      "id": "ercolino2026webgis",
+      "type": "Conference paper",
+      "status": "submitted",
+      "year": "2026",
+      "title": "Evaluating Conversational Interfaces in WebGIS Applications: A Case Study on Forest CO₂ Sequestration Valuation",
+      "authors": "Matteo Ercolino, Andrea Antonio Cantone, P. Battistoni, Giuliana Vitiello and Monica Sebillo",
+      "venue": "ASITA 2026 · Bologna, Italy",
+      "note": "Oral presentation. Full paper submitted for publication in Springer proceedings.",
+      "bibtex": "@misc{ercolino2026webgis,\n  author = {Ercolino, Matteo and Cantone, Andrea Antonio and Battistoni, P. and Vitiello, Giuliana and Sebillo, Monica},\n  title = {Evaluating Conversational Interfaces in {WebGIS} Applications: A Case Study on Forest {CO2} Sequestration Valuation},\n  year = {2026},\n  month = nov,\n  note = {ASITA 2026, Bologna, Italy. Oral presentation. Full paper submitted for publication in Springer proceedings}\n}",
+      "date": "November 2026"
+    },
+    {
       "id": "ercolino2026affect",
       "type": "Journal article",
       "year": "2026",
@@ -156,6 +168,10 @@
     "I work across geospatial systems, artificial intelligence and human-centred computing, alongside hands-on development of web, mobile and immersive applications."
   ],
   "reviewing": [
+    {
+      "venue": "Virtual Reality · 2026",
+      "description": "Reviewer for the Springer Nature journal. One manuscript reviewed."
+    },
     {
       "venue": "ISMAR 2026",
       "description": "Reviewer, Demonstrations track. Two submissions reviewed."
@@ -273,3 +289,4 @@
     }
   ]
 }
+

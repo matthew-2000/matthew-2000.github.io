@@ -48,6 +48,7 @@ export const ui = {
     supervisorName: "Prof. Monica M. L. Sebillo",
     read: "Read",
     paper: "Paper",
+    submitted: "Submitted",
     technologies: "Technologies",
     skillsLanguages: "Skills & languages",
     technical: "Technical skills",
@@ -114,6 +115,7 @@ export const ui = {
     supervisorName: "Prof.ssa Monica M. L. Sebillo",
     read: "Leggi",
     paper: "Articolo",
+    submitted: "Submitted",
     technologies: "Tecnologie",
     skillsLanguages: "Competenze e lingue",
     technical: "Competenze tecniche",
@@ -158,3 +160,4 @@ export const ui = {
     background: "formazione",
   },
 };
+

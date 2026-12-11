@@ -54,7 +54,7 @@ function publications(p, u) {
   return `<ol class="pub-list">${p.publications
     .map(
       (pub) =>
-        `<li class="publication reveal" id="${pub.id}"><div class="pub-meta"><span class="pub-year">${esc(pub.date.split(" ").pop())}</span><span>${esc(pub.date)}</span><span class="pill">${pub.type}</span></div><div class="pub-body"><h3><a href="https://doi.org/${pub.doi}">${esc(pub.title)}</a></h3><p class="pub-authors">${esc(pub.authors).replace("Matteo Ercolino", "<strong>Matteo Ercolino</strong>")}</p><p class="pub-venue">${esc(pub.venue)}</p><div class="pub-links"><a href="https://doi.org/${pub.doi}" aria-label="${u.read} ${esc(pub.title)}">${u.paper} ${arrow()}</a><details class="bibtex"><summary>BibTeX</summary><pre id="bib-${pub.id}"><code>${esc(pub.bibtex)}</code></pre></details></div></div></li>`,
+        `<li class="publication reveal" id="${pub.id}"><div class="pub-meta"><span class="pub-year">${esc(pub.date.split(" ").pop())}</span><span>${esc(pub.date)}</span><span class="pill">${pub.type}</span>${pub.status === "submitted" ? `<span class="pill">${u.submitted}</span>` : ""}</div><div class="pub-body"><h3>${pub.doi ? `<a href="https://doi.org/${pub.doi}">${esc(pub.title)}</a>` : esc(pub.title)}</h3><p class="pub-authors">${esc(pub.authors).replace("Matteo Ercolino", "<strong>Matteo Ercolino</strong>")}</p><p class="pub-venue">${esc(pub.venue)}</p>${pub.note ? `<p>${esc(pub.note)}</p>` : ""}<div class="pub-links">${pub.doi ? `<a href="https://doi.org/${pub.doi}" aria-label="${u.read} ${esc(pub.title)}">${u.paper} ${arrow()}</a>` : ""}<details class="bibtex"><summary>BibTeX</summary><pre id="bib-${pub.id}"><code>${esc(pub.bibtex)}</code></pre></details></div></div></li>`,
     )
     .join("")}</ol>`;
 }
@@ -77,7 +77,7 @@ function home(p, u) {
   const section = (id, title, inner, extra = "", cls = "") =>
     `<section class="content-section${cls}" id="${id}" aria-labelledby="${id}-title" data-section>${heading(id, title, extra)}${inner}</section>`;
   const stats = [
-    [String(p.publications.length), u.statPubs],
+    [String(p.publications.filter((pub) => pub.status !== "submitted").length), u.statPubs],
     [String(p.work.length), u.statWork],
     ...u.stats,
   ];
@@ -138,3 +138,4 @@ export function render(p, page = "home", lang = "en", u) {
       : home(p, u);
   return `<!doctype html><html lang="${lang}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f6f3ec"><title>${title}</title><meta name="description" content="${description}">${redirected ? `<meta http-equiv="refresh" content="0;url=/#${target}"><meta name="robots" content="noindex">` : page === "notfound" ? '<meta name="robots" content="noindex">' : ""}<link rel="canonical" href="${p.site}${base}"><link rel="alternate" hreflang="en" href="${p.site}/"><link rel="alternate" hreflang="it" href="${p.site}/it/"><link rel="alternate" hreflang="x-default" href="${p.site}/"><meta property="og:locale" content="${lang === "it" ? "it_IT" : "en_GB"}"><meta property="og:locale:alternate" content="${lang === "it" ? "en_GB" : "it_IT"}"><meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:url" content="${p.site}${base}"><meta property="og:image" content="${p.site}/assets/social-preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${u.pageTitle}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${description}"><meta name="twitter:image" content="${p.site}/assets/social-preview.png"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin><script src="/assets/theme.js"></script><link rel="stylesheet" href="/assets/site.css"><script type="application/ld+json">${JSON.stringify(structured).replaceAll("<", "\\u003c")}</script><script src="/assets/site.js" defer></script></head><body>${header(lang, u)}${body}</body></html>`;
 }
+
